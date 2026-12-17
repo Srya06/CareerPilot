@@ -1,0 +1,55 @@
+@import "tailwindcss";
+
+:root {
+  --background: #fafaf8;
+  --surface: #f1f2ef;
+  --text: #1b1d1b;
+  --muted: #5d625d;
+  --border: #dde0da;
+  --accent: #1f6f5c;
+  --accent-foreground: #fafaf8;
+  --radius-control: 12px;
+  --radius-card: 16px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #121312;
+    --surface: #1c1e1c;
+    --text: #ecedea;
+    --muted: #a5aaa4;
+    --border: #30332f;
+    --accent: #5cc2a7;
+    --accent-foreground: #121312;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-border: var(--border);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --radius-control: var(--radius-control);
+  --radius-card: var(--radius-card);
+  --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
